@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --pine: #0b1210;
+  --pine-soft: #131f1b;
+  --ivory: #faf6f0;
+  --crimson: #9e1b32;
+  --gold: #dfc086;
+  --muted: #a6a095;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--pine);
+  color: var(--ivory);
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+body {
+  background-color: var(--pine);
+  color: var(--ivory);
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+.font-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-hand {
+  font-family: var(--font-hand), cursive, sans-serif;
+}
